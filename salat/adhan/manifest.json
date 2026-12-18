@@ -1,0 +1,592 @@
+{
+  "sunnah_fajr": [
+    {
+      "fileName": "Abdulbasit_Abdusamad.mp3",
+      "name": "Abdulbasit Abdusamad"
+    },
+    {
+      "fileName": "Abdulbasit_Abdusamad-2.mp3",
+      "name": "Abdulbasit Abdusamad 2"
+    },
+    {
+      "fileName": "Ahmad_Nawaf_Al_Mejlad.mp3",
+      "name": "Ahmad Nawaf Al Mejlad"
+    },
+    {
+      "fileName": "Ahmd_At_Trablsy.mp3",
+      "name": "Ahmd At Trablsy"
+    },
+    {
+      "fileName": "Ahmed_Abdurahman_Darar.mp3",
+      "name": "Ahmed Abdurahman Darar"
+    },
+    {
+      "fileName": "Al_Haram_Al_Madane.mp3",
+      "name": "Al Haram Al Madane"
+    },
+    {
+      "fileName": "Al_Haram_Al_Maqe.mp3",
+      "name": "Al Haram Al Maqe"
+    },
+    {
+      "fileName": "Al_Jazaer.mp3",
+      "name": "Al Jazaer"
+    },
+    {
+      "fileName": "Al_Kuwait.mp3",
+      "name": "Al Kuwait"
+    },
+    {
+      "fileName": "Al_Kuwait-2.mp3",
+      "name": "Al Kuwait 2"
+    },
+    {
+      "fileName": "Ibraheem_Jabr_Abu_Raheq.mp3",
+      "name": "Ibraheem Jabr Abu Raheq"
+    },
+    {
+      "fileName": "Malek_Chibat_Al_Hamd.mp3",
+      "name": "Malek Chibat Al Hamd"
+    },
+    {
+      "fileName": "Mansoor_Az_Zahrani.mp3",
+      "name": "Mansoor Az Zahrani"
+    },
+    {
+      "fileName": "Mishary_Alafasi.mp3",
+      "name": "Mishary Alafasi"
+    },
+    {
+      "fileName": "Mishary_Rashid_Alafasy.mp3",
+      "name": "Mishary Rashid Alafasy"
+    },
+    {
+      "fileName": "Mishary_Rashid_Alafasy-2.mp3",
+      "name": "Mishary Rashid Alafasy 2"
+    },
+    {
+      "fileName": "Misr_Al_Qahera.mp3",
+      "name": "Misr Al Qahera"
+    },
+    {
+      "fileName": "Muhammed_Imran.mp3",
+      "name": "Muhammed Imran"
+    },
+    {
+      "fileName": "Umm_Al_Quwain.mp3",
+      "name": "Umm Al Quwain"
+    },
+    {
+      "fileName": "Yaseen_Al_Aassaf.mp3",
+      "name": "Yaseen Al Aassaf"
+    }
+  ],
+  "sunnah_other": [
+    {
+      "fileName": "Abdul_Basit.mp3",
+      "name": "Abdul Basit"
+    },
+    {
+      "fileName": "Abdul_Ghaffar.mp3",
+      "name": "Abdul Ghaffar"
+    },
+    {
+      "fileName": "Abdul_Hakam.mp3",
+      "name": "Abdul Hakam"
+    },
+    {
+      "fileName": "Abdulatiy_Nasf.mp3",
+      "name": "Abdulatiy Nasf"
+    },
+    {
+      "fileName": "Abdulazim_Zahir.mp3",
+      "name": "Abdulazim Zahir"
+    },
+    {
+      "fileName": "Abdulaziz_Harbi.mp3",
+      "name": "Abdulaziz Harbi"
+    },
+    {
+      "fileName": "Abdulaziz_Harbi-2.mp3",
+      "name": "Abdulaziz Harbi 2"
+    },
+    {
+      "fileName": "Abdulaziz_Harbi-3.mp3",
+      "name": "Abdulaziz Harbi 3"
+    },
+    {
+      "fileName": "Abdulbasit_Abdussamed.mp3",
+      "name": "Abdulbasit Abdussamed"
+    },
+    {
+      "fileName": "Abdulfettah_Shashai.mp3",
+      "name": "Abdulfettah Shashai"
+    },
+    {
+      "fileName": "Abdulhamid_Besusi.mp3",
+      "name": "Abdulhamid Besusi"
+    },
+    {
+      "fileName": "Abdullah_Yusuf.mp3",
+      "name": "Abdullah Yusuf"
+    },
+    {
+      "fileName": "Abdulmunim_Tuhi.mp3",
+      "name": "Abdulmunim Tuhi"
+    },
+    {
+      "fileName": "Abdussamed.mp3",
+      "name": "Abdussamed"
+    },
+    {
+      "fileName": "Ahmed_Edib.mp3",
+      "name": "Ahmed Edib"
+    },
+    {
+      "fileName": "Ahmed_Naina.mp3",
+      "name": "Ahmed Naina"
+    },
+    {
+      "fileName": "Ahmed_Naina-2.mp3",
+      "name": "Ahmed Naina 2"
+    },
+    {
+      "fileName": "Ahmed_Ruzeyki.mp3",
+      "name": "Ahmed Ruzeyki"
+    },
+    {
+      "fileName": "Ahmed_Sleyman_Sudani.mp3",
+      "name": "Ahmed Sleyman Sudani"
+    },
+    {
+      "fileName": "Ahmed_Trablusi.mp3",
+      "name": "Ahmed Trablusi"
+    },
+    {
+      "fileName": "Al_Hussaini.mp3",
+      "name": "Al Hussaini"
+    },
+    {
+      "fileName": "Alaqsa.mp3",
+      "name": "Alaqsa"
+    },
+    {
+      "fileName": "Albania.mp3",
+      "name": "Albania"
+    },
+    {
+      "fileName": "Algeria.mp3",
+      "name": "Algeria"
+    },
+    {
+      "fileName": "Algeria-2.mp3",
+      "name": "Algeria 2"
+    },
+    {
+      "fileName": "Ali_Huzeyyin.mp3",
+      "name": "Ali Huzeyyin"
+    },
+    {
+      "fileName": "Ali_Mahmud.mp3",
+      "name": "Ali Mahmud"
+    },
+    {
+      "fileName": "Ali_Misbah.mp3",
+      "name": "Ali Misbah"
+    },
+    {
+      "fileName": "Anter_Said_Musaellem.mp3",
+      "name": "Anter Said Musaellem"
+    },
+    {
+      "fileName": "Anter_Said_Musellem.mp3",
+      "name": "Anter Said Musellem"
+    },
+    {
+      "fileName": "Anter_Said_Musellem-2.mp3",
+      "name": "Anter Said Musellem 2"
+    },
+    {
+      "fileName": "Asim_Bahari.mp3",
+      "name": "Asim Bahari"
+    },
+    {
+      "fileName": "Athan.mp3",
+      "name": "Athan"
+    },
+    {
+      "fileName": "Bakir_Bash.mp3",
+      "name": "Bakir Bash"
+    },
+    {
+      "fileName": "Bilal_Fethi.mp3",
+      "name": "Bilal Fethi"
+    },
+    {
+      "fileName": "Birecik_Fevzi_Polat.mp3",
+      "name": "Birecik Fevzi Polat"
+    },
+    {
+      "fileName": "Daresselam.mp3",
+      "name": "Daresselam"
+    },
+    {
+      "fileName": "Digreery.mp3",
+      "name": "Digreery"
+    },
+    {
+      "fileName": "Ebulayneyn_Shaisha.mp3",
+      "name": "Ebulayneyn Shaisha"
+    },
+    {
+      "fileName": "Ebulayneyn_Shaisha-2.mp3",
+      "name": "Ebulayneyn Shaisha 2"
+    },
+    {
+      "fileName": "Ebulayneyn_Shaisha-3.mp3",
+      "name": "Ebulayneyn Shaisha 3"
+    },
+    {
+      "fileName": "Egypt.mp3",
+      "name": "Egypt"
+    },
+    {
+      "fileName": "Egypt-2.mp3",
+      "name": "Egypt 2"
+    },
+    {
+      "fileName": "Fethi_Muhammed_Kandil.mp3",
+      "name": "Fethi Muhammed Kandil"
+    },
+    {
+      "fileName": "Hafez.mp3",
+      "name": "Hafez"
+    },
+    {
+      "fileName": "Hafiz_Murad.mp3",
+      "name": "Hafiz Murad"
+    },
+    {
+      "fileName": "Halab.mp3",
+      "name": "Halab"
+    },
+    {
+      "fileName": "Hamdi_Zamil.mp3",
+      "name": "Hamdi Zamil"
+    },
+    {
+      "fileName": "Hocaefendi_Ve_Mustafa_Ismail.mp3",
+      "name": "Hocaefendi Ve Mustafa Ismail"
+    },
+    {
+      "fileName": "Iran.mp3",
+      "name": "Iran"
+    },
+    {
+      "fileName": "Jerusalem.mp3",
+      "name": "Jerusalem"
+    },
+    {
+      "fileName": "Kamil_Yusuf_Behtimi.mp3",
+      "name": "Kamil Yusuf Behtimi"
+    },
+    {
+      "fileName": "Kamil_Yusuf_Behtimi-2.mp3",
+      "name": "Kamil Yusuf Behtimi 2"
+    },
+    {
+      "fileName": "Kamil_Yusuf_Behtimi-3.mp3",
+      "name": "Kamil Yusuf Behtimi 3"
+    },
+    {
+      "fileName": "Kuran_Musikisi.mp3",
+      "name": "Kuran Musikisi"
+    },
+    {
+      "fileName": "Madinah.mp3",
+      "name": "Madinah"
+    },
+    {
+      "fileName": "Mahmud_Abdulhakem.mp3",
+      "name": "Mahmud Abdulhakem"
+    },
+    {
+      "fileName": "Mahmud_Ali_Benna.mp3",
+      "name": "Mahmud Ali Benna"
+    },
+    {
+      "fileName": "Mahmud_Bicrimi.mp3",
+      "name": "Mahmud Bicrimi"
+    },
+    {
+      "fileName": "Mahmud_Halil_Husari.mp3",
+      "name": "Mahmud Halil Husari"
+    },
+    {
+      "fileName": "Mahmud_Muhammed_Ramazan.mp3",
+      "name": "Mahmud Muhammed Ramazan"
+    },
+    {
+      "fileName": "Mahmud_Muhammed_Ramazan-2.mp3",
+      "name": "Mahmud Muhammed Ramazan 2"
+    },
+    {
+      "fileName": "Makkah.mp3",
+      "name": "Makkah"
+    },
+    {
+      "fileName": "Malaysia.mp3",
+      "name": "Malaysia"
+    },
+    {
+      "fileName": "Mansur_Shami_Demanhuri.mp3",
+      "name": "Mansur Shami Demanhuri"
+    },
+    {
+      "fileName": "Meari_Raid_Afasi.mp3",
+      "name": "Meari Raid Afasi"
+    },
+    {
+      "fileName": "Minshawi.mp3",
+      "name": "Minshawi"
+    },
+    {
+      "fileName": "Muhammed_Abdulaziz_Hasan.mp3",
+      "name": "Muhammed Abdulaziz Hasan"
+    },
+    {
+      "fileName": "Muhammed_Atiyyeh_Hisab.mp3",
+      "name": "Muhammed Atiyyeh Hisab"
+    },
+    {
+      "fileName": "Muhammed_Bedr_Huseyin.mp3",
+      "name": "Muhammed Bedr Huseyin"
+    },
+    {
+      "fileName": "Muhammed_Cibril.mp3",
+      "name": "Muhammed Cibril"
+    },
+    {
+      "fileName": "Muhammed_Rifat.mp3",
+      "name": "Muhammed Rifat"
+    },
+    {
+      "fileName": "Muhammed_Rifat-2.mp3",
+      "name": "Muhammed Rifat 2"
+    },
+    {
+      "fileName": "Muhammed_Seleme.mp3",
+      "name": "Muhammed Seleme"
+    },
+    {
+      "fileName": "Muhammed_Seyyid_Hasaneynfather_Of_Muhammed_Cibril.mp3",
+      "name": "Muhammed Seyyid Hasaneynfather Of Muhammed Cibril"
+    },
+    {
+      "fileName": "Muhammed_Siddik_Minshevi.mp3",
+      "name": "Muhammed Siddik Minshevi"
+    },
+    {
+      "fileName": "Muhammed_Siddik_Minshevi-2.mp3",
+      "name": "Muhammed Siddik Minshevi 2"
+    },
+    {
+      "fileName": "Muhammed_Siddik_Minshevi-3.mp3",
+      "name": "Muhammed Siddik Minshevi 3"
+    },
+    {
+      "fileName": "Muhammed_Siddik_Minshevi_sela.mp3",
+      "name": "Muhammed Siddik Minshevi sela"
+    },
+    {
+      "fileName": "Muhammed_Tuhi.mp3",
+      "name": "Muhammed Tuhi"
+    },
+    {
+      "fileName": "mustafa_Ismail.mp3",
+      "name": "mustafa Ismail"
+    },
+    {
+      "fileName": "mustafa_Ismail-10.mp3",
+      "name": "mustafa Ismail 10"
+    },
+    {
+      "fileName": "mustafa_Ismail-2.mp3",
+      "name": "mustafa Ismail 2"
+    },
+    {
+      "fileName": "mustafa_Ismail-3.mp3",
+      "name": "mustafa Ismail 3"
+    },
+    {
+      "fileName": "mustafa_Ismail-4.mp3",
+      "name": "mustafa Ismail 4"
+    },
+    {
+      "fileName": "mustafa_Ismail-5.mp3",
+      "name": "mustafa Ismail 5"
+    },
+    {
+      "fileName": "mustafa_Ismail-6.mp3",
+      "name": "mustafa Ismail 6"
+    },
+    {
+      "fileName": "mustafa_Ismail-7.mp3",
+      "name": "mustafa Ismail 7"
+    },
+    {
+      "fileName": "mustafa_Ismail-8.mp3",
+      "name": "mustafa Ismail 8"
+    },
+    {
+      "fileName": "mustafa_Ismail-9.mp3",
+      "name": "mustafa Ismail 9"
+    },
+    {
+      "fileName": "Mustafa_Orhan.mp3",
+      "name": "Mustafa Orhan"
+    },
+    {
+      "fileName": "Naghshbandi.mp3",
+      "name": "Naghshbandi"
+    },
+    {
+      "fileName": "Nasir_Katemi.mp3",
+      "name": "Nasir Katemi"
+    },
+    {
+      "fileName": "Nasreddin_Tubar.mp3",
+      "name": "Nasreddin Tubar"
+    },
+    {
+      "fileName": "Ney.mp3",
+      "name": "Ney"
+    },
+    {
+      "fileName": "Ragib_Mustafa_Galvesh.mp3",
+      "name": "Ragib Mustafa Galvesh"
+    },
+    {
+      "fileName": "Saber.mp3",
+      "name": "Saber"
+    },
+    {
+      "fileName": "Said_Abdussamed_Zenati.mp3",
+      "name": "Said Abdussamed Zenati"
+    },
+    {
+      "fileName": "Seyyid_Mutevelli_Abdulal.mp3",
+      "name": "Seyyid Mutevelli Abdulal"
+    },
+    {
+      "fileName": "Seyyid_Mutevelli_Abdulal-2.mp3",
+      "name": "Seyyid Mutevelli Abdulal 2"
+    },
+    {
+      "fileName": "Seyyid_Nakshibendi.mp3",
+      "name": "Seyyid Nakshibendi"
+    },
+    {
+      "fileName": "Shaban_Abdulaziz_Sayyad.mp3",
+      "name": "Shaban Abdulaziz Sayyad"
+    },
+    {
+      "fileName": "Shaban_Abdulaziz_Sayyad-2.mp3",
+      "name": "Shaban Abdulaziz Sayyad 2"
+    },
+    {
+      "fileName": "Shaban_Abdulaziz_Sayyad-3.mp3",
+      "name": "Shaban Abdulaziz Sayyad 3"
+    },
+    {
+      "fileName": "Shahhat_Muhammed_Enver.mp3",
+      "name": "Shahhat Muhammed Enver"
+    },
+    {
+      "fileName": "Sharif_Doman.mp3",
+      "name": "Sharif Doman"
+    },
+    {
+      "fileName": "Syria.mp3",
+      "name": "Syria"
+    },
+    {
+      "fileName": "Taha_Feshni.mp3",
+      "name": "Taha Feshni"
+    },
+    {
+      "fileName": "Tirmizi.mp3",
+      "name": "Tirmizi"
+    },
+    {
+      "fileName": "Turk.mp3",
+      "name": "Turk"
+    },
+    {
+      "fileName": "Turk-2.mp3",
+      "name": "Turk 2"
+    },
+    {
+      "fileName": "Yasir_Dusari.mp3",
+      "name": "Yasir Dusari"
+    },
+    {
+      "fileName": "Yusuf_Islam.mp3",
+      "name": "Yusuf Islam"
+    },
+    {
+      "fileName": "Yusuf_Islam-2.mp3",
+      "name": "Yusuf Islam 2"
+    }
+  ],
+  "shia": [
+    {
+      "fileName": "Aghati.mp3",
+      "name": "Aghati"
+    },
+    {
+      "fileName": "Ghalwash.mp3",
+      "name": "Ghalwash"
+    },
+    {
+      "fileName": "Kazem_Zadeh.mp3",
+      "name": "Kazem Zadeh"
+    },
+    {
+      "fileName": "Moazzen_Zadeh.mp3",
+      "name": "Moazzen Zadeh"
+    },
+    {
+      "fileName": "Mohammad_Zadeh.mp3",
+      "name": "Mohammad Zadeh"
+    },
+    {
+      "fileName": "Rezaeian.mp3",
+      "name": "Rezaeian"
+    },
+    {
+      "fileName": "Rowhani_Nejad.mp3",
+      "name": "Rowhani Nejad"
+    },
+    {
+      "fileName": "Salimi.mp3",
+      "name": "Salimi"
+    },
+    {
+      "fileName": "Sharif.mp3",
+      "name": "Sharif"
+    },
+    {
+      "fileName": "Sobhdel.mp3",
+      "name": "Sobhdel"
+    },
+    {
+      "fileName": "Tasvieh_Chi.mp3",
+      "name": "Tasvieh Chi"
+    },
+    {
+      "fileName": "Tookhi.mp3",
+      "name": "Tookhi"
+    }
+  ]
+}
