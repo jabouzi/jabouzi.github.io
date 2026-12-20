@@ -1,0 +1,1 @@
+Canonical files are generated from the original paired start/end timings. Split-part timestamps are offset by the preceding part duration; each output keeps the interval end points and the full audio duration. Original input files are preserved here. The source disclaimer remains in the parent directory.
